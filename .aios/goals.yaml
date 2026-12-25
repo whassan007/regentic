@@ -38,6 +38,7 @@ targets:
       - README.md
     acceptance:
       - Supports EU, UK, and US legal fixtures without ambiguity
+      - Generates deterministic counterexamples
   - id: goal-regentic-2
     stage: designed
     title: Run automated compliance audits against policies
